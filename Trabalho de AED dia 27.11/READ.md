@@ -1,7 +1,7 @@
 ##### Miguel Angelo Gonzatto Chiacchio Filho M1
 
 #### Problema LeetCode515:
-__Dada uma árvore qualquer, devolva um vetor com contendo o maior valor daquela altura.__
+__Dada uma árvore qualquer, devolva um vetor contendo o maior valor entre todos os nós na mesma altura.__
 
 ### Exemplo:
 Entrada: [1,2,3].
