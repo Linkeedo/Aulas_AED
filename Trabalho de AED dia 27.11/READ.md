@@ -8,10 +8,10 @@ Entrada: [1,2,3].
 Saída esperada: [1,3]
 
 # Testes: 
-[Resultado LeetCode](https://leetcode.com/problems/multiply-strings/submissions/2131198350)
+[[Resultado LeetCode](https://leetcode.com/problems/multiply-strings/submissions/2131198350)](https://leetcode.com/problems/find-largest-value-in-each-tree-row/submissions/2205952829)
 
 
-<img width="695" height="675" alt="{67D40FFE-C506-42F6-BDE1-60F1F6DB5C7C}" src="https://github.com/user-attachments/assets/20435af2-c8b5-4170-91b3-9cbbd37e9afc" />
+<img width="702" height="680" alt="{8944805B-CF93-478E-BE31-59518C886D11}" src="https://github.com/user-attachments/assets/4108fee7-2e7d-4f0f-bbaa-8ee6ef9d0d61" />
 
 1.
 árvore = [1,3,2,5,3,null,9]
