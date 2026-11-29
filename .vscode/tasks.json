@@ -16,7 +16,10 @@
         "${fileDirname}\\${fileBasenameNoExtension}.exe"
       ],
       "options": {
-        "cwd": "${fileDirname}"
+        "cwd": "${fileDirname}",
+        "env": {
+          "PATH": "C:\\msys64\\clang64\\bin;${env:PATH}"
+        }
       },
       "problemMatcher": [
         "$gcc"
@@ -30,7 +33,7 @@
 
     
     // --- OPÇÃO COMENTADA: GCC Original (Sem ASan) ---
-    /* {
+    /*{
       "type": "cppbuild",
       "label": "C/C++: gcc.exe build active file",
       "command": "C:\\mingw64\\bin\\gcc.exe",
@@ -52,7 +55,7 @@
         "isDefault": true
       },
       "detail": "compiler: C:\\mingw64\\bin\\gcc.exe"
-    } */
+    }*/
    
   ]
 }

@@ -156,7 +156,7 @@ struct ListNode *addTwoNumbers( struct ListNode *l1, struct ListNode *l2 ) {
 						novo->val = novo->val % 10; 
 					}
                 }else{
-					if( l1 == NULL && l2 == NULL && resto != 0){
+					if( l1 == NULL && l2 == NULL && resto != 0 ){
 						struct ListNode *novo = malloc( sizeof( struct ListNode ) );
 						novo->next = cauda->next;
 						cauda->next = novo;
