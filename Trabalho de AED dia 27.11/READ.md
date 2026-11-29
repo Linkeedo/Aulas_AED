@@ -8,7 +8,7 @@ Entrada: [1,2,3].
 Saída esperada: [1,3]
 
 # Testes: 
-[[Resultado LeetCode](https://leetcode.com/problems/multiply-strings/submissions/2131198350)](https://leetcode.com/problems/find-largest-value-in-each-tree-row/submissions/2205952829)
+[[Resultado LeetCode](https://leetcode.com/problems/multiply-strings/submissions/2131198350)]
 
 
 <img width="702" height="680" alt="{8944805B-CF93-478E-BE31-59518C886D11}" src="https://github.com/user-attachments/assets/4108fee7-2e7d-4f0f-bbaa-8ee6ef9d0d61" />
