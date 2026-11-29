@@ -128,9 +128,7 @@ void MaiorLinha( struct TreeNode *root, int **r, int *returnSize, int camada){
 int *largestValues( struct TreeNode *root, int *returnSize ) {
 /* >>> ESCREVA SUA SOLUÇÃO AQUI DENTRO <<< */
 	*returnSize = 0;
-	if( root == NULL)
-		return NULL;
-
+	
 	int camada = 0;
 	int *resposta = NULL;
 	MaiorLinha( root, &resposta, returnSize, camada);
