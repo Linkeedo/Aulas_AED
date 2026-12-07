@@ -1,0 +1,47 @@
+void BanirDireito( char* senate, bool* voto, int a , int* rContador, int* dContador, int tamanho){
+    char teste = senate[ a ];
+    for ( int i = a ; i <= ( tamanho - 1 ) ; i++ ){
+        if ( senate[ i ] != teste && voto[ i ] == true ){
+            voto[ i ] = false;
+            if( teste == 'D')
+                (*rContador)--;
+            else
+                (*dContador)--;
+            return;
+        }
+        if ( i == tamanho - 1 )
+            i = -1;
+    }
+    return;
+}
+
+char* predictPartyVictory(char* senate) {
+    int tamanho = strlen ( senate );
+    bool podeVotar[ tamanho ];
+    int rContador = 0, dContador = 0;
+
+    for( int i = 0 ; i <= ( tamanho - 1 ) ; i++ ){
+        if( senate[ i ] == 'D')
+        dContador++;
+        else
+        rContador++;
+    }
+
+    for( int i = 0 ; i <= ( tamanho - 1 ) ; i++ )
+        podeVotar[i] = true;
+
+    for (int i = 0 ; i <= ( tamanho - 1 ) ; i++ ){
+        if( podeVotar[ i ] == true ){
+                
+            if ( dContador == 0 )
+                return "Radiant";
+            if ( rContador == 0 )
+                return "Dire";
+
+            BanirDireito( senate, podeVotar, i , &rContador, &dContador , tamanho);
+        }
+        if ( i == tamanho - 1 )
+            i = -1;
+    }
+    return NULL;
+}
