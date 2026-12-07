@@ -11,7 +11,8 @@ Saída esperada: "9655"
 [[Resultado LeetCode](https://leetcode.com/problems/largest-number/submissions/2211118657)]
 
 
-<img width="702" height="680" alt="{8944805B-CF93-478E-BE31-59518C886D11}" src="https://github.com/user-attachments/assets/4108fee7-2e7d-4f0f-bbaa-8ee6ef9d0d61" />
+<img width="725" height="696" alt="{FF4EDFF7-0E4A-44A5-AD43-B1AAEDDC9951}" src="https://github.com/user-attachments/assets/352b4d37-9bc5-4b05-bc2c-68e7e286a484" />
+
 
 1.
 Entrada = [3, 30, 34, 5, 9]
