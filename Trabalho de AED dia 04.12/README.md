@@ -1,28 +1,28 @@
 ##### Miguel Angelo Gonzatto Chiacchio Filho M1
 
-#### Problema LeetCode515:
-__Dada uma árvore qualquer, devolva um vetor contendo o maior valor entre todos os nós na mesma altura.__
+#### Problema LeetCode179:
+__Dado um vetor de inteiros, devolva, em string, o maior número possível que pode ser criado juntando os inteiros do vetor.__
 
 ### Exemplo:
-Entrada: [1,2,3].
-Saída esperada: [1,3]
+Entrada: [5,65,9].
+Saída esperada: "9655"
 
 # Testes: 
-[[Resultado LeetCode](https://leetcode.com/problems/multiply-strings/submissions/2131198350)]
+[[Resultado LeetCode](https://leetcode.com/problems/largest-number/submissions/2211118657)]
 
 
 <img width="702" height="680" alt="{8944805B-CF93-478E-BE31-59518C886D11}" src="https://github.com/user-attachments/assets/4108fee7-2e7d-4f0f-bbaa-8ee6ef9d0d61" />
 
 1.
-árvore = [1,3,2,5,3,null,9]
-resposta: [1,3,9]
+Entrada = [3, 30, 34, 5, 9]
+resposta: "9534330"
   
 2.
-árvore = [1,2,3]
-resposta: [1,3]
+Entrada = [999999999, 1000000000]
+resposta: "9999999991000000000"
   
 3.
-árvore = [1,3,null,null,9,null,5,null,6,null]
-resposta: [1,3,9,5,6]
+Entrada = [824, 938, 1399, 5607, 6973, 5703, 9609, 4398, 8247]
+resposta: "9609938824824769735703560743981399"
 
-O programa feito em aula não roda, apesar de compilar, durante alguns testes nos minutos finais eu apaguei uma parte importante do código com que fez que ele sofra algum problema durante a execução, a minha lógica permaneceu a mesma para os dois códigos, mas concertei o problema de ponteiros que era o principal que estava errado, e melhorei um pouco o método que eu estava usando.
+Encontrei alguns problemas sem solução durante a aula, eu não sabia como transformar um inteiro em uma string e não percebi que não podia alterar o retorno da função de comparação do qsort, então acabei seguindo até o fim com uma lógica falha.
